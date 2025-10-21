@@ -2,9 +2,12 @@ package com.medium;
 
 import com.epam.tat.module4.Calculator;
 import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.parallel.Execution;
+import org.junit.jupiter.api.parallel.ExecutionMode;
+
 import static org.junit.jupiter.api.Assertions.*;
 
-
+@Execution(ExecutionMode.CONCURRENT)
 class DivTest {
 
   Calculator calc;
